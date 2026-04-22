@@ -1,0 +1,19 @@
+# Core
+pandas>=2.0
+openpyxl>=3.1          # Excel I/O
+numpy>=1.26
+tqdm>=4.66
+
+# Embedding backend — install ONE of the following blocks:
+
+# Option A: SentenceTransformers (default, no cloud credentials needed)
+sentence-transformers>=2.7
+torch>=2.1              # CPU build is fine; use torch+cu121 for GPU
+
+# Option B: Vertex AI  (uncomment if using --backend vertex_ai)
+# google-cloud-aiplatform>=1.50
+
+# API server (optional — only needed for api.py)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
